@@ -21,3 +21,5 @@ The Mahakumbh 2025 family story and reported figures are referenced with links i
 - [Hindustan Times — Pintu Mahra and family at the Sangam](https://www.hindustantimes.com/india-news/lot-of-efforts-boatman-praised-by-yogi-adityanath-for-earning-rs-30-crore-during-mahakumbh-101741206339663.html)
 
 The ₹30 crore figure is labelled as reported coverage / a figure cited in the Assembly, not an independently audited BookSangam financial statement.
+
+5. **“Sangam-Prayagraj”** — Clickmaster21. [Source file](https://commons.wikimedia.org/wiki/File:Sangam-Prayagraj.jpg) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Used in the closing image section; displayed as supplied.
