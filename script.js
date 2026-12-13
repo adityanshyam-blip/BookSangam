@@ -1,6 +1,8 @@
 const menuButton = document.querySelector(".menu-toggle");
 const nav = document.querySelector("#primary-nav");
 const form = document.querySelector("#bookingForm");
+const heroInner = document.querySelector(".hero-inner");
+if (form && heroInner) heroInner.appendChild(form);
 const status = document.querySelector("#form-status");
 const year = document.querySelector("#year");
 const dateInput = document.querySelector("#booking-date");
