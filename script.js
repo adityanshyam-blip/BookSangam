@@ -19,5 +19,5 @@ form?.addEventListener("submit", (event) => {
     "Guests: " + encodeURIComponent(guests) + "%0A" +
     "Name: " + encodeURIComponent(name);
 
-  window.open("https://wa.me/917266961835?text=" + message, "_blank", "noopener");
+  window.open("https://wa.me/919555430092?text=" + message, "_blank", "noopener");
 });
