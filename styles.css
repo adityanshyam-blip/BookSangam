@@ -577,3 +577,8 @@ body{font-family:var(--sans);background:var(--paper);color:var(--ink);letter-spa
  html{scroll-behavior:auto}
  *,*::before,*::after{transition:none!important;animation:none!important}
 }
+
+
+/* Reference-inspired typography: clean, readable booking-platform sans */
+:root{--sans:"Roboto",Arial,sans-serif}
+body{font-family:var(--sans)}
