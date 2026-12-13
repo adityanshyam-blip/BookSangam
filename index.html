@@ -3,59 +3,169 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#101b25">
-  <meta name="description" content="BookSangam is making a few thoughtful improvements. We'll be back online by 8:00 AM IST. For bookings and information, call or WhatsApp us.">
-  <title>We'll Be Back Soon | BookSangam</title>
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23101b25'/%3E%3Ctext x='32' y='44' text-anchor='middle' font-family='Georgia,serif' font-size='40' fill='%23d5b982'%3EB%3C/text%3E%3C/svg%3E">
+  <meta name="theme-color" content="#10252b">
+  <meta name="description" content="Private boat experiences at Triveni Sangam, Prayagraj. Plan a private Sangam ride or Prayagraj Darshan with BookSangam.">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>BookSangam — Find Your Moment on the Sangam</title>
+  <link rel="icon" href="https://photoshop-api.adobe.io/v2/short-url/urn:aaid:ps:US:24d8bdad-7d6c-4d7d-a9cd-a8ae3fa90226">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Cormorant+Garamond:wght@500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <style>
-    :root{color-scheme:dark;--ink:#f5f1e9;--muted:#aab6bb;--gold:#d5b982;--line:rgba(230,221,202,.17)}
-    *{box-sizing:border-box}
-    html{min-height:100%;background:#101b25}
-    body{margin:0;min-height:100vh;font-family:Manrope,Arial,sans-serif;color:var(--ink);background:radial-gradient(ellipse at 50% 38%,rgba(67,99,104,.25),transparent 48%),linear-gradient(145deg,#101b25 0%,#172832 52%,#0c171f 100%);display:grid;place-items:center;padding:28px;overflow-x:hidden}
-    body:before,body:after{content:"";position:fixed;pointer-events:none;border:1px solid rgba(213,185,130,.10);border-radius:50%;width:min(82vw,760px);aspect-ratio:1;left:50%;top:50%;transform:translate(-50%,-50%)}
-    body:after{width:min(65vw,590px);border-color:rgba(213,185,130,.07)}
-    .wrap{position:relative;z-index:1;width:min(100%,720px);text-align:center;padding:clamp(30px,7vw,68px) clamp(22px,6vw,64px);border:1px solid var(--line);background:rgba(11,23,30,.48);box-shadow:0 28px 100px rgba(0,0,0,.22);backdrop-filter:blur(10px)}
-    .brand{display:inline-flex;align-items:center;gap:12px;margin-bottom:clamp(42px,8vw,76px);font-size:15px;font-weight:800;letter-spacing:.13em;text-transform:uppercase}
-    .brand-mark{width:34px;height:34px;display:grid;place-items:center;border:1px solid rgba(213,185,130,.65);border-radius:50%;color:var(--gold);font:600 21px/1 "Cormorant Garamond",Georgia,serif}
-    .eyebrow{font-size:10px;font-weight:800;letter-spacing:.28em;text-transform:uppercase;color:var(--gold)}
-    h1{font-family:"Cormorant Garamond",Georgia,serif;font-size:clamp(56px,10vw,92px);line-height:.91;font-weight:600;letter-spacing:-.035em;margin:22px 0 20px}
-    h1 em{font-weight:500;color:var(--gold)}
-    .copy{max-width:470px;margin:0 auto;color:#c1cacc;font-size:14px;line-height:1.9}.copy.hindi{max-width:520px;margin-top:12px;font-family:"Noto Sans Devanagari",sans-serif;font-size:13px;line-height:1.85}
-    .time{display:inline-flex;flex-direction:column;gap:7px;margin:34px 0 32px;padding:17px 28px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-    .time span:first-child{font-size:9px;font-weight:800;letter-spacing:.22em;color:var(--muted);text-transform:uppercase}
-    .time strong{font-size:16px;letter-spacing:.04em;color:var(--ink)}
-    .actions{display:flex;justify-content:center;flex-wrap:wrap;gap:12px;margin-top:4px}
-    .btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;text-decoration:none;font-size:11px;font-weight:800;letter-spacing:.09em;text-transform:uppercase;transition:transform .2s,background .2s}
-    .btn:hover{transform:translateY(-2px)}
-    .primary{background:var(--gold);color:#18232a}
-    .secondary{border:1px solid rgba(245,241,233,.35);color:var(--ink)}
-    .foot{margin-top:42px;padding-top:22px;border-top:1px solid var(--line);color:#849399;font-size:10px;letter-spacing:.12em;text-transform:uppercase}
-    .foot a{color:var(--gold);text-decoration:none}
-    @media(max-width:480px){body{padding:15px}.wrap{padding:30px 20px}.brand{margin-bottom:48px}.actions{flex-direction:column}.btn{width:100%}.foot{line-height:1.8}}
-  </style>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
-  <main class="wrap">
-    <div class="brand">
-      <span class="brand-mark" aria-hidden="true">B</span>
-      <span>BookSangam</span>
-    </div>
-    <div class="eyebrow">A little pause. A better experience.</div>
-    <h1>We'll be back<br><em>by the river.</em></h1>
-    <p class="copy">Dear guests, we’re making a few thoughtful improvements to make your BookSangam experience even better. We’re sorry for the temporary inconvenience and truly appreciate your patience. For bookings or any questions, please call or WhatsApp us—our team will be glad to help.</p>
-    <p class="copy hindi" lang="hi">प्रिय अतिथियों, आपकी बेहतर सेवा के लिए हम वेबसाइट में कुछ सुधार कर रहे हैं। हुई असुविधा के लिए हमें खेद है और आपके धैर्य के लिए धन्यवाद। बुकिंग या किसी भी जानकारी के लिए कृपया कॉल या WhatsApp करें—हमारी टीम आपकी सहायता के लिए उपलब्ध है।</p>
-    <div class="time">
-      <span>Website reopens</span>
-      <strong>14 December · 8:00 AM IST</strong>
-    </div>
-    <div class="actions">
-      <a class="btn primary" href="tel:+919555430092">Call +91 95554 30092</a>
-      <a class="btn secondary" href="https://wa.me/919555430092?text=Hello%20BookSangam%2C%20I%20need%20information%20about%20a%20boat%20ride." target="_blank" rel="noopener">WhatsApp for bookings &amp; queries ↗</a>
-    </div>
-    <div class="foot">Private boat experiences · Prayagraj<br>For bookings &amp; enquiries: <a href="tel:+919555430092">+91 95554 30092</a></div>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="BookSangam home">
+      <img src="https://photoshop-api.adobe.io/v2/short-url/urn:aaid:ps:US:24d8bdad-7d6c-4d7d-a9cd-a8ae3fa90226" alt="" width="38" height="38">
+      <span>Book<span class="brand-accent">Sangam</span></span>
+    </a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation">
+      <span></span><span></span>
+    </button>
+    <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+      <a href="#experiences">Experiences</a>
+      <a href="#story">Our story</a>
+      <a href="#recognition">Recognition</a>
+      <a href="#contact">Contact</a>
+      <a class="nav-book" href="#booking">Plan your ride <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <img class="hero-image" src="https://commons.wikimedia.org/wiki/Special:Redirect/file/Allahabad%20(Prayag%20Sangam).jpg?width=2200" alt="The meeting of rivers at Triveni Sangam in Prayagraj" fetchpriority="high">
+      <div class="hero-shade"></div>
+      <div class="hero-inner">
+        <p class="eyebrow light-eyebrow"><span></span> PRAYAGRAJ · TRIVENI SANGAM</p>
+        <h1 id="hero-title">Some moments<br>belong <em>to the river.</em></h1>
+        <p class="hero-lede">A more personal way to experience the Sangam. Bring your people, take in the view, and let the river set the pace.</p>
+        <div class="hero-actions">
+          <a class="button button-gold" href="#booking">Plan your boat ride <span aria-hidden="true">↗</span></a>
+          <a class="quiet-link" href="#experiences">Discover experiences <span aria-hidden="true">↓</span></a>
+        </div>
+      </div>
+      <div class="hero-caption"><span>YOUR STARTING POINT</span><strong>Hotel Prayag Darshan · Arail</strong></div>
+      <div class="hero-index">01 <i></i> THE SANGAM</div>
+    </section>
+
+    <section class="intro section-shell">
+      <div class="section-label"><span>01</span> THE EXPERIENCE</div>
+      <div class="intro-layout">
+        <h2>A quieter way<br>to <em>see Prayagraj.</em></h2>
+        <div class="intro-copy">
+          <p class="intro-lede">BookSangam brings you onto the water with a simple promise: a well-organised, personal boat experience at the heart of Prayagraj.</p>
+          <p>From a private Sangam ride with your family to a first visit through the city's riverside landmarks, we keep the experience clear, comfortable and personal.</p>
+          <a class="text-link" href="#booking">Start planning <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="experiences section-shell" id="experiences">
+      <div class="section-topline"><div class="section-label"><span>02</span> CHOOSE YOUR EXPERIENCE</div><p>Two ways to experience Prayagraj from the water.</p></div>
+      <div class="experience-grid">
+        <article class="experience-card experience-featured">
+          <a class="experience-photo" href="#booking" aria-label="Book a Private Sangam Boat">
+            <img src="https://commons.wikimedia.org/wiki/Special:Redirect/file/Wooden%20boat%20on%20the%20Ganges%20at%20Triveni%20Sangam%2C%20Prayagraj%2C%20India.jpg?width=1400" alt="Wooden boat on the Ganges at Triveni Sangam" loading="lazy">
+            <span class="photo-tag">PRIVATE EXPERIENCE</span>
+          </a>
+          <div class="card-overline"><span>EXPERIENCE 01</span><span>UP TO 10 GUESTS</span></div>
+          <div class="card-heading"><h3>Private Sangam Boat</h3><span class="card-price">₹3,000 <small>/ boat</small></span></div>
+          <p>Your own boat for up to 10 guests. Ideal for families and groups looking for a private ride on the Sangam.</p>
+          <a class="card-link" href="#booking">Book a private ride <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="experience-card">
+          <a class="experience-photo" href="#booking" aria-label="Plan Prayagraj Darshan">
+            <img src="https://commons.wikimedia.org/wiki/Special:Redirect/file/Allahabad%2C%20Triveni%20Sangam%2024%20-%20Adarsh%20Credit%20Cooperative%20Society%20%2838650113284%29.jpg?width=1400" alt="Boats at Triveni Sangam in Prayagraj" loading="lazy">
+            <span class="photo-tag">SIGHTSEEING</span>
+          </a>
+          <div class="card-overline"><span>EXPERIENCE 02</span><span>LOCAL DARSHAN</span></div>
+          <div class="card-heading"><h3>Prayagraj Darshan</h3><span class="card-price">₹300 <small>/ person*</small></span></div>
+          <p>A local sightseeing experience around the Sangam and selected landmarks, designed for first-time visitors.</p>
+          <a class="card-link" href="#booking">Plan your darshan <span aria-hidden="true">↗</span></a>
+        </article>
+      </div>
+      <p class="fine-print">* Conditions apply. Availability and final details are confirmed directly with BookSangam.</p>
+    </section>
+
+    <section class="recognition" id="recognition">
+      <div class="recognition-year" aria-hidden="true">2025</div>
+      <div class="recognition-content">
+        <div class="section-label section-label-light"><span>03</span> RECOGNITION & MILESTONES</div>
+        <p class="recognition-kicker">A LOCAL STORY, WIDER RECOGNITION</p>
+        <h2>A boating story<br>that reached the <em>Assembly.</em></h2>
+        <p>The Mahakumbh 2025 boatman-family success story was highlighted by Hon’ble Chief Minister Shri Yogi Adityanath in the Uttar Pradesh Assembly.</p>
+        <a class="text-link text-link-light" href="https://www.youtube.com/watch?v=MAN9bMKISGQ" target="_blank" rel="noopener noreferrer">Watch the Aaj Tak story <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+
+    <section class="story section-shell" id="story">
+      <div class="story-photo">
+        <img src="https://commons.wikimedia.org/wiki/Special:Redirect/file/Triveni%20Sangam%20Prayagraj.jpg?width=1400" alt="Wide view of Triveni Sangam, Prayagraj" loading="lazy">
+        <span class="photo-index">PRAYAGRAJ, UTTAR PRADESH</span>
+      </div>
+      <div class="story-content">
+        <div class="section-label"><span>04</span> OUR STORY</div>
+        <h2>River first.<br><em>People always.</em></h2>
+        <p>BookSangam is rooted in the boating culture of Prayagraj and built around a straightforward hospitality mindset: make it easy to arrive, easy to book and worth remembering.</p>
+        <div class="story-facts">
+          <div><span>01</span><strong>Up to 10</strong><small>guests on a private boat</small></div>
+          <div><span>02</span><strong>6:30 AM – 5:30 PM</strong><small>operating hours</small></div>
+          <div><span>03</span><strong>Arail</strong><small>starting point</small></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="booking-section" id="booking">
+      <div class="booking-layout section-shell">
+        <div class="booking-intro">
+          <div class="section-label section-label-light"><span>05</span> PLAN YOUR RIDE</div>
+          <p class="booking-kicker">YOUR TIME ON THE WATER STARTS HERE</p>
+          <h2>Make a plan.<br><em>We'll take it from there.</em></h2>
+          <p>Choose your experience, share your preferred date and time, and send the details to us on WhatsApp for confirmation.</p>
+          <div class="booking-note"><span class="note-mark">i</span><span>Your request is not a confirmed booking. Our team will check availability with you on WhatsApp.</span></div>
+        </div>
+        <form class="booking-form" id="bookingForm">
+          <label for="experience-select">Your experience</label>
+          <select id="experience-select" name="experience" required>
+            <option value="Private Sangam Boat — ₹3,000 / boat">Private Sangam Boat — ₹3,000 / boat</option>
+            <option value="Prayagraj Darshan — ₹300 / person*">Prayagraj Darshan — ₹300 / person*</option>
+          </select>
+          <div class="form-row">
+            <div><label for="booking-date">Preferred date</label><input id="booking-date" name="date" type="date" required></div>
+            <div><label for="booking-time">Preferred time</label><input id="booking-time" name="time" type="time" required></div>
+          </div>
+          <label for="guest-count">Number of guests</label>
+          <input id="guest-count" name="guests" type="number" min="1" max="10" value="2" inputmode="numeric" required>
+          <label for="guest-name">Your name</label>
+          <input id="guest-name" name="name" type="text" minlength="2" maxlength="60" autocomplete="name" placeholder="Enter your name" required>
+          <button class="button button-gold form-submit" type="submit">Continue on WhatsApp <span aria-hidden="true">↗</span></button>
+          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+          <p class="form-disclaimer">We only use these details to prepare your WhatsApp booking enquiry. No payment is collected on this website.</p>
+        </form>
+      </div>
+    </section>
+
+    <section class="payment-section section-shell">
+      <div><div class="section-label"><span>06</span> PAYMENT</div><h2>Simple after<br><em>confirmation.</em></h2></div>
+      <div class="payment-copy"><p>We keep payment separate from the booking request. First confirm your experience and availability with us; payment details can then be shared through the booking conversation.</p><a class="button button-outline" href="https://wa.me/919555430092?text=Hello%20BookSangam%2C%20I%20would%20like%20to%20ask%20about%20payment%20for%20my%20boat%20booking." target="_blank" rel="noopener noreferrer">Ask about payment <span aria-hidden="true">↗</span></a></div>
+    </section>
+
+    <section class="contact-section section-shell" id="contact">
+      <div class="section-label"><span>07</span> GET IN TOUCH</div>
+      <div class="contact-layout">
+        <div><p class="contact-kicker">WE'LL MEET YOU BY THE RIVER</p><h2>Meet us<br><em>at the Sangam.</em></h2><p class="contact-address">Hotel Prayag Darshan<br>Arail, Prayagraj, Uttar Pradesh</p></div>
+        <div class="contact-list">
+          <a href="tel:+919555430092"><span>Call us</span><strong>+91 95554 30092 <i>↗</i></strong></a>
+          <a href="https://wa.me/919555430092?text=Hello%20BookSangam%2C%20I%20want%20to%20plan%20a%20boat%20ride." target="_blank" rel="noopener noreferrer"><span>WhatsApp</span><strong>Start a conversation <i>↗</i></strong></a>
+          <a href="https://www.google.com/maps/search/?api=1&query=Hotel+Prayag+Darshan+Arail+Prayagraj" target="_blank" rel="noopener noreferrer"><span>Directions</span><strong>Find the starting point <i>↗</i></strong></a>
+          <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer"><span>Instagram</span><strong>Follow BookSangam <i>↗</i></strong></a>
+        </div>
+      </div>
+    </section>
   </main>
+
+  <footer class="site-footer"><a class="brand footer-brand" href="#top"><img src="https://photoshop-api.adobe.io/v2/short-url/urn:aaid:ps:US:24d8bdad-7d6c-4d7d-a9cd-a8ae3fa90226" alt="" width="30" height="30"><span>Book<span class="brand-accent">Sangam</span></span></a><p>Private boat experiences · Prayagraj</p><p>© <span id="year"></span> BookSangam</p></footer>
 </body>
 </html>
