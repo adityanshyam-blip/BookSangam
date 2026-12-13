@@ -55,6 +55,6 @@ form?.addEventListener("submit", (event) => {
   ].join("\n");
 
   const whatsappUrl = "https://wa.me/919555430092?text=" + encodeURIComponent(message);
-  const opened = window.open(whatsappUrl, "_blank", "noopener,noreferrer");
-  if (!opened && status) status.textContent = "If WhatsApp did not open, please use the WhatsApp contact link below.";
+  window.open(whatsappUrl, "_blank", "noopener,noreferrer");
+  if (status) status.textContent = "Your request is ready. Review it and press Send in WhatsApp.";
 });
